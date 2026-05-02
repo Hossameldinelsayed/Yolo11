@@ -1,0 +1,157 @@
+function [relative_distance,relative_velocity,mioTrackIndex] = findLeadCar(confirmedTracks, laneWidth, lane, positionSelector)
+% Robust lead car selection with startup warm-up + physical sanity filters.
+% State assumed: [x;vx;y;vy;z;vz]  (3D constant velocity)
+
+numStates  = 6;
+numTracks  = confirmedTracks.NumTracks;
+
+% Defaults
+mioTrackIndex = 0;
+
+% ======= time base (no need for external time signal) =======
+persistent tStart lastMIO lastX
+if isempty(tStart)
+    tStart  = tic;
+    lastMIO = uint32(0);
+    lastX   = single(1e6);
+end
+tNow = toc(tStart);
+
+% ======= parameters you can tune safely =======
+warmupSec        = 1.5;   % ignore unstable tracks in first N seconds
+minForwardX      = 2.0;   % must be at least 2m ahead
+maxForwardX      = 200.0; % ignore absurd far tracks (for stability)
+maxAbsVx         = 60.0;  % m/s sanity bound
+maxAbsY          = 10.0;  % m lateral bound
+holdMIOsec       = 0.35;  % avoid fast switching (hysteresis)
+maxJumpX         = 15.0;  % max allowed sudden lead jump (m) within short time
+jumpWindowSec    = 0.25;  % window for jump check
+
+% Lane width fallback
+if isempty(laneWidth) || laneWidth <= 0
+    laneWidth = single(3.6);
+end
+halfLaneWidth = laneWidth/2;
+
+% ======= lane boundary polynomials (same as original) =======
+if lane.Left.Strength > 0.01
+    lb = [lane.Left.CurvatureDerivative/6,...
+          lane.Left.Curvature/2,...
+          lane.Left.HeadingAngle,...
+          lane.Left.LateralOffset];
+else
+    lb = single([0,0,0, halfLaneWidth]);
+end
+
+if lane.Right.Strength > 0.01
+    rb = [lane.Right.CurvatureDerivative/6,...
+          lane.Right.Curvature/2,...
+          lane.Right.HeadingAngle,...
+          lane.Right.LateralOffset];
+else
+    rb = single([0,0,0,-halfLaneWidth]);
+end
+
+% ======= choose best candidate =======
+bestX = single(1e6);
+bestI = uint32(0);
+
+for i = 1:numTracks
+
+    % Track state
+    st = confirmedTracks.Tracks(i).State;
+    pos = positionSelector * st;
+
+    x  = single(pos(1));          % forward (relative to ego)
+    y  = single(pos(2));          % lateral (relative to ego)
+    vx = single(st(2));           % forward velocity of track
+
+    % ---- hard physical filters ----
+    if ~isfinite(x) || ~isfinite(y) || ~isfinite(vx)
+        continue;
+    end
+    if x <= minForwardX || x > maxForwardX
+        continue;
+    end
+    if abs(vx) > maxAbsVx || abs(y) > maxAbsY
+        continue;
+    end
+
+    % ---- early warmup: extra strict to kill startup ghost ----
+    if tNow < warmupSec
+        % stricter near start
+        if x < 5
+            continue;
+        end
+        if abs(vx) > 30
+            continue;
+        end
+    end
+
+    % ---- lane gating ----
+    yLeft  = polyval(lb, x);
+    yRight = polyval(rb, x);
+    if ~(yRight <= y && y <= yLeft)
+        continue;
+    end
+
+    % ---- choose closest in-lane forward ----
+    if x < bestX
+        bestX = x;
+        bestI = uint32(i);
+    end
+end
+
+% ======= hysteresis / anti-switch guard =======
+% Keep previous MIO briefly if candidate jumps too fast or switches too often
+persistent lastSwitchTime
+if isempty(lastSwitchTime)
+    lastSwitchTime = 0;
+end
+
+if bestI > 0
+    % proposed new lead
+    newX = bestX;
+
+    % if we had a previous lead, prevent absurd jump/switch
+    if lastMIO > 0
+        dt = tNow - lastSwitchTime;
+
+        % If switching within hold window -> keep old
+        if bestI ~= lastMIO && dt < holdMIOsec
+            bestI = lastMIO;
+            newX  = lastX;
+        end
+
+        % If new lead X jumps unrealistically fast in short window -> keep old
+        if bestI ~= lastMIO && dt < jumpWindowSec && abs(newX - lastX) > maxJumpX
+            bestI = lastMIO;
+            newX  = lastX;
+        end
+    end
+
+    % update switch time if changed
+    if bestI ~= lastMIO
+        lastSwitchTime = tNow;
+    end
+
+    mioTrackIndex = double(bestI);
+    lastMIO = bestI;
+    lastX   = newX;
+else
+    % no valid lead
+    mioTrackIndex = 0;
+    lastMIO = uint32(0);
+    lastX   = single(1e6);
+end
+
+% ======= outputs =======
+if mioTrackIndex > 0
+    mioState = confirmedTracks.Tracks(mioTrackIndex).State;
+else
+    mioState = 10000*ones(numStates,1,'like',confirmedTracks.Tracks(1).State);
+end
+
+relative_distance = mioState(1);  % x
+relative_velocity = mioState(2);  % vx
+end

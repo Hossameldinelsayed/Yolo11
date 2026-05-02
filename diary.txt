@@ -1,0 +1,239 @@
+Warning: 'Output Port 2' of 'LaneFollowingController/MPC Controller/Path Following Control System' is not connected.
+Warning: 'Output Port 1' of 'LaneFollowingController/MPC Controller/RateLimit_Accel' is not connected.
+Warning: 'Input Port 1' of 'LaneFollowingController/MPC Controller/Steering Angle' is not connected.
+Warning: 'Input Port 1' of 'LaneFollowingController/MPC Controller/Acceleration' is not connected.
+Warning: 'Input Port 1' of 'LaneFollowingController/MPC Controller/InValueLimiters/LPF_RelDist' is not connected.
+Warning: 'Output Port 1' of 'LaneFollowingController/MPC Controller/InValueLimiters/LPF_RelDist' is not connected.
+Warning: Using find_system without the 'Variants' argument skips inactive Variant Subsystem blocks in the search. This behavior will change in a future release to look at all choices of the Variant Subsystem. To find blocks that are active in simulation or code generation, compile the model and use the built-in variant filters with the 'MatchFilter' option. To find all blocks use filter '@Simulink.match.allVariants' with the 'MatchFilter' option.
+Warning: Using find_system without the 'Variants' argument skips inactive Variant Subsystem blocks in the search. This behavior will change in a future release to look at all choices of the Variant Subsystem. To find blocks that are active in simulation or code generation, compile the model and use the built-in variant filters with the 'MatchFilter' option. To find all blocks use filter '@Simulink.match.allVariants' with the 'MatchFilter' option.
+Warning: Using find_system without the 'Variants' argument skips inactive Variant Subsystem blocks in the search. This behavior will change in a future release to look at all choices of the Variant Subsystem. To find blocks that are active in simulation or code generation, compile the model and use the built-in variant filters with the 'MatchFilter' option. To find all blocks use filter '@Simulink.match.allVariants' with the 'MatchFilter' option.
+Warning: Using find_system without the 'Variants' argument skips inactive Variant Subsystem blocks in the search. This behavior will change in a future release to look at all choices of the Variant Subsystem. To find blocks that are active in simulation or code generation, compile the model and use the built-in variant filters with the 'MatchFilter' option. To find all blocks use filter '@Simulink.match.allVariants' with the 'MatchFilter' option.
+Warning: Block diagram 'HighwayLaneFollowingTestBench_y11' contains one or more parameterized library links. To find the parameterized links use the Model Advisor.  The diagram has been saved but may not behave as you intended. 
+Warning: Block diagram 'HighwayLaneFollowingTestBench_y11' contains one or more parameterized library links. To find the parameterized links use the Model Advisor.  The diagram has been saved but may not behave as you intended. 
+Error: Simulink does not have enough information to determine output sizes for this block. If you think the errors below are inaccurate, try specifying types for the block inputs and/or sizes for the block outputs.  
+
+
+Error: Undefined function or variable st.
+
+Function 'Find Lead Car' (#1945.1945.1947), line 63, column 26:
+"st"
+Launch diagnostic report.
+
+Error: Undefined function or variable st.
+
+Function 'Find Lead Car' (#1945.2090.2095), line 67, column 17:
+"st(2)"
+Launch diagnostic report.
+
+Error: Errors occurred during parsing of 'LaneFollowingDecisionLogic/Find Lead Car'.
+
+
+Error: Simulink unable to determine sizes and/or types of the outputs for block 'LaneFollowingDecisionLogic/Find Lead Car' due to errors in the block body, or limitations of the underlying analysis. The errors might be inaccurate. Fix the indicated errors, or explicitly specify sizes and/or types for all block outputs.
+
+
+Warning: Block diagram 'HighwayLaneFollowingTestBench_y11' contains one or more parameterized library links. To find the parameterized links use the Model Advisor.  The diagram has been saved but may not behave as you intended. 
+Warning: Block diagram 'HighwayLaneFollowingTestBench_y11' contains one or more parameterized library links. To find the parameterized links use the Model Advisor.  The diagram has been saved but may not behave as you intended. 
+Warning: Block diagram 'HighwayLaneFollowingTestBench_y11' contains one or more parameterized library links. To find the parameterized links use the Model Advisor.  The diagram has been saved but may not behave as you intended. 
+Warning: Block diagram 'HighwayLaneFollowingTestBench_y11' contains one or more parameterized library links. To find the parameterized links use the Model Advisor.  The diagram has been saved but may not behave as you intended. 
+Error: Simulink does not have enough information to determine output sizes for this block. If you think the errors below are inaccurate, try specifying types for the block inputs and/or sizes for the block outputs.  
+
+
+Error: Undefined function or variable st.
+
+Function 'Find Lead Car' (#1945.2051.2053), line 67, column 26:
+"st"
+Launch diagnostic report.
+
+Error: Undefined function or variable st.
+
+Function 'Find Lead Car' (#1945.2196.2201), line 71, column 17:
+"st(2)"
+Launch diagnostic report.
+
+Error: Errors occurred during parsing of 'LaneFollowingDecisionLogic/Find Lead Car'.
+
+
+Error: Simulink unable to determine sizes and/or types of the outputs for block 'LaneFollowingDecisionLogic/Find Lead Car' due to errors in the block body, or limitations of the underlying analysis. The errors might be inaccurate. Fix the indicated errors, or explicitly specify sizes and/or types for all block outputs.
+
+
+Warning: Block diagram 'HighwayLaneFollowingTestBench_y11' contains one or more parameterized library links. To find the parameterized links use the Model Advisor.  The diagram has been saved but may not behave as you intended. 
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 11.3
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 11.3282
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 11.3563
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 11.4
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 11.4135
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 11.4269
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 11.4644
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 11.5
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 11.5438
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 11.5876
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 11.6
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 11.622
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 11.644
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 11.7
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 11.7156
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 11.7311
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 11.7705
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 11.8
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 11.8219
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 11.8438
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 11.8657
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 11.8876
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 11.9
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 11.9031
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 11.9061
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 11.9188
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 11.9315
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 11.9441
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 11.9594
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 11.9747
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 11.99
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 12
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 12.0017
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 12.0033
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 12.0113
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 12.029
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 12.0467
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 12.0644
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 12.0821
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 12.1
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 12.1008
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 12.1015
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 12.1053
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 12.1243
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 12.1512
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 12.1781
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 12.2
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 12.2014
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 12.2028
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 12.2099
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 12.235
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 12.2601
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 12.2853
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 12.3
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 12.3043
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 12.3085
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 12.3272
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 12.3459
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 12.3645
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 12.3832
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 12.4
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 12.4143
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 12.4286
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 12.4429
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 12.4572
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 12.4715
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 12.4858
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 12.5
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 12.5057
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 12.5114
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 12.527
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 12.5426
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 12.5582
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 12.5738
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 12.5894
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 12.6
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 12.6005
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 12.6011
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 12.6038
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 12.6174
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 12.6362
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 12.655
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 12.6738
+Warning: Assertion detected in 'HighwayLaneFollowingTestBench_y11/Metrics Assessment/Verify Time gap' at time 12.6972
+Warning: Block diagram 'HighwayLaneFollowingTestBench_y11' contains one or more parameterized library links. To find the parameterized links use the Model Advisor.  The diagram has been saved but may not behave as you intended. 
+Warning: Using find_system without the 'Variants' argument skips inactive Variant Subsystem blocks in the search. This behavior will change in a future release to look at all choices of the Variant Subsystem. To find blocks that are active in simulation or code generation, compile the model and use the built-in variant filters with the 'MatchFilter' option. To find all blocks use filter '@Simulink.match.allVariants' with the 'MatchFilter' option.
+Error: Unable to write a value of type double into a variable of type single. Code generation does not support changing types through assignment. To investigate the cause of the type mismatch, check preceding assignments or input type specifications.
+
+Function 'Find Lead Car' (#1875.4159.4176), line 177, column 5:
+"relative_distance"
+Launch diagnostic report.
+
+Error: Unable to write a value of type double into a variable of type single. Code generation does not support changing types through assignment. To investigate the cause of the type mismatch, check preceding assignments or input type specifications.
+
+Function 'Find Lead Car' (#1875.4196.4213), line 178, column 5:
+"relative_velocity"
+Launch diagnostic report.
+
+Error: Errors occurred during parsing of 'LaneFollowingDecisionLogic/Find Lead Car'.
+
+
+Error: Unable to write a value of type double into a variable of type single. Code generation does not support changing types through assignment. To investigate the cause of the type mismatch, check preceding assignments or input type specifications.
+
+Function 'MATLAB Function' (#1906.332.337), line 17, column 5:
+"d_out"
+Launch diagnostic report.
+
+Error: Unable to write a value of type double into a variable of type single. Code generation does not support changing types through assignment. To investigate the cause of the type mismatch, check preceding assignments or input type specifications.
+
+Function 'MATLAB Function' (#1906.352.358), line 18, column 5:
+"rv_out"
+Launch diagnostic report.
+
+Error: Errors occurred during parsing of 'LaneFollowingDecisionLogic/MATLAB Function'.
+
+
+Warning: Block diagram 'HighwayLaneFollowingTestBench_y11' contains one or more parameterized library links. To find the parameterized links use the Model Advisor.  The diagram has been saved but may not behave as you intended. 
+Warning: Block diagram 'HighwayLaneFollowingTestBench_y11' contains one or more parameterized library links. To find the parameterized links use the Model Advisor.  The diagram has been saved but may not behave as you intended. 
+Error: Unable to write a value of type double into a variable of type single. Code generation does not support changing types through assignment. To investigate the cause of the type mismatch, check preceding assignments or input type specifications.
+
+Function 'Find Lead Car' (#1875.4159.4176), line 177, column 5:
+"relative_distance"
+Launch diagnostic report.
+
+Error: Unable to write a value of type double into a variable of type single. Code generation does not support changing types through assignment. To investigate the cause of the type mismatch, check preceding assignments or input type specifications.
+
+Function 'Find Lead Car' (#1875.4196.4213), line 178, column 5:
+"relative_velocity"
+Launch diagnostic report.
+
+Error: Errors occurred during parsing of 'LaneFollowingDecisionLogic/Find Lead Car'.
+
+
+Warning: Block diagram 'HighwayLaneFollowingTestBench_y11' contains one or more parameterized library links. To find the parameterized links use the Model Advisor.  The diagram has been saved but may not behave as you intended. 
+Warning: Block diagram 'HighwayLaneFollowingTestBench_y11' contains one or more parameterized library links. To find the parameterized links use the Model Advisor.  The diagram has been saved but may not behave as you intended. 
+Warning: Block diagram 'HighwayLaneFollowingTestBench_y11' contains one or more parameterized library links. To find the parameterized links use the Model Advisor.  The diagram has been saved but may not behave as you intended. 
+Warning: Block diagram 'HighwayLaneFollowingTestBench_y11' contains one or more parameterized library links. To find the parameterized links use the Model Advisor.  The diagram has been saved but may not behave as you intended. 
+Warning: Block diagram 'HighwayLaneFollowingTestBench_y11' contains one or more parameterized library links. To find the parameterized links use the Model Advisor.  The diagram has been saved but may not behave as you intended. 
+Error: Unable to write a value of type single into a variable of type double. Code generation does not support changing types through assignment. To investigate the cause of the type mismatch, check preceding assignments or input type specifications.
+
+Function 'MATLAB Function' (#1906.359.364), line 17, column 5:
+"d_out"
+Launch diagnostic report.
+
+Error: Unable to write a value of type single into a variable of type double. Code generation does not support changing types through assignment. To investigate the cause of the type mismatch, check preceding assignments or input type specifications.
+
+Function 'MATLAB Function' (#1906.379.385), line 18, column 5:
+"rv_out"
+Launch diagnostic report.
+
+Error: Errors occurred during parsing of 'LaneFollowingDecisionLogic/MATLAB Function'.
+
+
+Warning: Block diagram 'HighwayLaneFollowingTestBench_y11' contains one or more parameterized library links. To find the parameterized links use the Model Advisor.  The diagram has been saved but may not behave as you intended. 
+Warning: Using find_system without the 'Variants' argument skips inactive Variant Subsystem blocks in the search. This behavior will change in a future release to look at all choices of the Variant Subsystem. To find blocks that are active in simulation or code generation, compile the model and use the built-in variant filters with the 'MatchFilter' option. To find all blocks use filter '@Simulink.match.allVariants' with the 'MatchFilter' option.
+Error: Program interruption (Ctrl-C) has been detected.
+Error: Program interruption (Ctrl-C) has been detected.
+Warning: Fast Restart mode cannot be enabled for model 'HighwayLaneFollowingTestBench_y11' for the following reasons:
+Warning: Fast Restart mode relies on the ability to save the model's operating point. However, the following error occurred when an attempt was made to save the operating point:
+Warning: Unable to save operating point because block 'Pack Detections/Pack Vehicle Detections' contains state variables that are not compatible with simulation state save and restore.
+### Searching for referenced models in model 'HighwayLaneFollowingTestBench_y11'.
+### Found 5 model reference targets to update.
+### Starting serial model reference simulation build.
+### Successfully updated the model reference simulation target for: ForwardVehicleSensorFusion
+### Successfully updated the model reference simulation target for: LaneFollowingController
+### Build procedure for LaneFollowingDecisionLogic aborted due to an error.
+
+Build Summary
+
+Model reference simulation targets:
+
+Model                       Build Reason                                                   Status                                                 Build Duration
+================================================================================================================================================================
+ForwardVehicleSensorFusion  Information cache folder or artifacts were missing.            Code generated and compiled.                           0h 2m 42.832s 
+LaneFollowingController     Information cache folder or artifacts were missing.            Code generated and compiled.                           0h 0m 22.498s 
+LaneFollowingDecisionLogic  Target (LaneFollowingDecisionLogic_msf.mexw64) did not exist.  Failed to build. For more information, see build log.  0d            
+
+2 of 5 models built (0 models already up to date)
+Build duration: 0h 3m 13.4s
+Warning: Block diagram 'HighwayLaneFollowingTestBench_y11_before_RL_20260319_151358' contains one or more parameterized library links. To find the parameterized links use the Model Advisor.  The diagram has been saved but may not behave as you intended. 

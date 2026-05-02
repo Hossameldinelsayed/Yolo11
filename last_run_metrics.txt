@@ -1,0 +1,5 @@
+RMS lateral deviation (m): 0.0330
+TargetLost (%): 1.00
+RMS relative distance valid (m): 31.7381
+RMS relative velocity valid (m/s): 2.6247
+Min ego speed (m/s): 5.8316

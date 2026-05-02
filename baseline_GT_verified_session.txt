@@ -1,0 +1,22 @@
+Baseline GT Verified Session
+Timestamp: 2026-04-12 18:08:33
+Model: HighwayLaneFollowingTestBench_y11
+Detector: YOLO11
+Branch: GT_best_pt_verified
+USE_NEW_ONNX: 0
+
+Metrics:
+MinEgoSpeed: 8.2083
+RMS_Lateral: 0.0329
+TargetLostPct: 3.9867
+RMS_RelDist: 32.9973
+RMS_RelVel: 1.7458
+MinRelDist: 22.2267
+
+Detection Metrics:
+TP: 509
+FP: 301
+FN: 225
+Precision: 0.6284
+Recall: 0.6935
+F1: 0.6593

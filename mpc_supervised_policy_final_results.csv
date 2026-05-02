@@ -1,0 +1,3 @@
+case_name,min_ego_speed,min_relative_distance,rms_relative_velocity
+baseline_1p5,8.0582,21.7852,1.8619
+new_supervised_policy,8.256,22.6041,1.7238
